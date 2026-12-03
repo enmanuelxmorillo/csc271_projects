@@ -1,0 +1,106 @@
+<!--
+Added a new page that wil allow user to find inperson places 
+it uses js to allow user to filter the list of places and types 
+
+used ai TO hlep with comments and orgnization of the code and css
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BugFlow - Get Help In Person</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/help.css">
+  </head>
+
+  <body>
+    <!-- Header: logo and navigation -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img
+            class="logo"
+            src="images/BugFlow.png"
+            alt="BugFlow Logo"
+            width="50"
+            height="50"
+          />
+          BugFlow
+        </a>
+
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="report.html">Report a Bug</a>
+          <a href="examples.html">Examples</a>
+          <a href="help.html" class="current">Get Help</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- Intro -->
+      <section class="help-intro">
+        <h1>Get Help In Person</h1>
+        <p class="lead">
+          Some problems are easier to fix face to face. Here are places in Rhode Island
+          where you can get hands-on help with your computer, phone or tablet.
+        </p>
+        <p>
+          Tip: <strong>bring your BugFlow report with you</strong> so the person helping
+          you understands the problem right away.
+        </p>
+      </section>
+
+      <hr>
+
+      <!-- List of places (filled in by js/help.js) -->
+      <section>
+        <h2>Find a Place</h2>
+
+        <div class="filters">
+          <button id="filter-all" class="filter-btn">All</button>
+          <button id="filter-campus" class="filter-btn">On Campus</button>
+          <button id="filter-library" class="filter-btn">Libraries</button>
+          <button id="filter-store" class="filter-btn">Stores</button>
+        </div>
+
+        <p id="place-count" class="hint"></p>
+        <div id="place-list"></div>
+
+        <p class="hint">
+          Hours and services can change, so call ahead before you go.
+        </p>
+      </section>
+
+      <hr>
+
+      <!-- What to bring -->
+      <section class="card bring-box">
+        <h2>What to Bring</h2>
+        <ul>
+          <li><strong>Your device</strong> and its charger, fully charged if you can</li>
+          <li><strong>Your passwords</strong> (you type them in yourself, never share them out loud)</li>
+          <li><strong>Your BugFlow report</strong>, printed or open on your phone</li>
+          <li><strong>Screenshots</strong> of any error messages you saw</li>
+        </ul>
+        <a class="btn" href="report.html">Write Your Bug Report First</a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="site-footer">
+      <p>
+        <a href="index.html">Home</a> | <a href="report.html">Report a Bug</a> |
+        <a href="examples.html">Examples</a> | <a href="help.html">Get Help</a>
+      </p>
+      <p>&copy; 2026 BugFlow - Enmanuel Morillo, CSC271</p>
+    </footer>
+
+    <script src="js/help.js"></script>
+  </body>
+</html>

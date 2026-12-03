@@ -6,8 +6,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BugFlow - Report Smarter</title>
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">  </head>
 
   <body>
     <!-- Header: logo and navigation -->
@@ -28,6 +28,7 @@
           <a href="index.html" class="current">Home</a>
           <a href="report.html">Report a Bug</a>
           <a href="examples.html">Examples</a>
+          <a href="help.html">Get Help</a>
         </nav>
       </div>
     </header>
@@ -126,6 +127,23 @@
       </section>
     </main>
 
+<section id="bug-board">
+  <h2>BugFlow Demo Board</h2>
+  <p class="board-intro">
+    This is a sample of what the BugFlow team sees after bug reports come in.
+    Each card is one reported bug, showing how serious it is, who is working on it,
+    and how many hours of work are left.
+  </p>
+
+  <div class="bug-card"></div>
+  <div class="bug-card"></div>
+
+  <button id="fix-btn">Mark login bug as fixed</button>
+  <p class="board-tip">
+    Click the button to pretend Maya finished fixing the login bug. Watch the first card:
+    its status changes to <strong>Fixed</strong> and its hours left drop to <strong>0</strong>.
+  </p>
+</section>
     <!-- Footer -->
     <footer id="site-footer">
       <p>
@@ -134,5 +152,6 @@
       </p>
       <p>&copy; 2026 BugFlow - Enmanuel Morillo, CSC271</p>
     </footer>
+    <script src="js/bug.js"></script>
   </body>
 </html>

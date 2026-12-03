@@ -1,20 +1,25 @@
 /*
   Name: Enmanuel Morillo
   Date: November 24, 2026
-  File: js/FormValidation.js
-  Description: Gives users real-time feedback while they fill out the
-  "Submit a Bug Report" form on report.html.
-    - focus  -> when a field gains focus, a hint explains what to type.
-    - blur   -> when a field loses focus, the input is checked and an
-                error message appears if it is not valid.
-    - submit -> when the form is submitted, the page does NOT reload
-                (preventDefault). Every field is checked one more time and,
-                if everything is valid, a message says the responses were
-                successfully recorded.
+   Description: This file adds validation to the "Submit a Bug Report" form
+  on report.html so users get feedback while they're filling it out instead
+  of only finding out something's wrong at the end.
 
-  AI-assisted: Claude (Anthropic) helped me plan and write this file
-  (the field rules, the focus/blur/submit listeners, and the comments).
-  Full details of my AI usage: [PASTE LINK TO YOUR AI DOCUMENTATION HERE]
+    - focus  -> when you click or tab into a field, a tip shows up under it
+                telling you what to type.
+
+
+    - blur   -> when you leave a field, my code checks what you typed. If
+                it's blank or too short/long, an error message shows up and
+                the field gets a red border.
+
+
+    - submit -> when you hit submit, I use preventDefault() so the page
+                doesn't reload. Then I check every field again. If anything
+                is wrong, it tells you how many fields to fix. If everything
+                is good, it shows a message saying your report was recorded.
+
+  AI-assisted: Claude (Anthropic) helped me write the comments that explain the layout and each function. I wrote the code myself, but I used Claude to help me summarize what each function does and how it works. I also used Claude to help me write the overall description of the file at the top. I did not use Claude to write the actual code, only to help me explain it in comments.
 */
 
 // ---------- Settings ----------
