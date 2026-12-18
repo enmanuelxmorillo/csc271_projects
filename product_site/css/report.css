@@ -1,0 +1,228 @@
+/*
+  Name: Enmanuel Morillo
+  Date: December 2, 2026
+  File: css/report.css
+
+  Styles only the Report a Bug page (report.html) uses: the form,
+  the screenshot upload box, the Bug Priority Calculator and the
+  messages from the Assignment 11 form scripts.
+*/
+
+
+/* ---------- Report a Bug form ---------- */
+#bug-form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #0F172A;
+  font-weight: bold;
+}
+
+#bug-form input[type="text"],
+#bug-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+/* Dashed box around the screenshot upload (picture + text) */
+.upload-box {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 2px dashed #93C5FD;
+  border-radius: 10px;
+  background-color: #EFF6FF;
+}
+
+.upload-box p {
+  margin-top: 0;
+  color: #64748B;
+  font-size: 14px;
+}
+
+
+/* ---------- Bug Priority Calculator ---------- */
+
+/* Main container for the Bug Priority Calculator */
+.bug-calculator {
+  max-width: 500px; /* Limits how wide the calculator can be */
+  margin: 40px auto; /* Centers the calculator on the page */
+  padding: 30px; /* Adds space inside the calculator */
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 10px; /* Rounds the corners */
+}
+
+/* Calculator heading */
+.bug-calculator h2 {
+  text-align: center; /* Centers the heading */
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Labels for severity and frequency */
+.bug-calculator label {
+  display: block; /* Puts each label on its own line */
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Styling for both sliders */
+#severity,
+#howFrequent {
+  width: 100%; /* Makes sliders fill the container */
+  cursor: pointer;
+  accent-color: #2563eb; /* Changes the slider color */
+}
+
+/* Numbers displayed below the sliders */
+#severityValue,
+#howFrequentValue {
+  text-align: right;
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Calculate Priority button */
+#calculatePriority {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Changes button color when the mouse is over it */
+#calculatePriority:hover {
+  background-color: #1d4ed8;
+}
+
+/* Area where the calculation result appears */
+#result {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #eff6ff;
+  color: #1e40af;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Hides the result box when there is no result */
+#result:empty {
+  display: none;
+}
+
+
+/* ---------- Form feedback (Assignment 11: Events) ---------- */
+/* Styles for the messages that js/FormValidation.js and
+   js/ReportPreview.js show while the user fills out the form. */
+
+/* Message under each field (pulled up closer to its field) */
+.field-message {
+  margin: -14px 0 20px;
+  font-size: 14px;
+  min-height: 0;
+}
+
+/* Hides the message area when there is nothing to show */
+.field-message:empty {
+  display: none;
+}
+
+/* Blue tip shown when a field gains focus */
+.field-message.hint {
+  color: #1E40AF;
+}
+
+/* Red error shown when a field loses focus with bad input */
+.field-message.error {
+  color: #DC2626;
+  font-weight: bold;
+}
+
+/* Green message when the input is valid */
+.field-message.valid {
+  color: #16A34A;
+}
+
+/* Red border on a field that has an error */
+#bug-form .input-error {
+  border-color: #DC2626;
+  background-color: #FEF2F2;
+}
+
+/* Box for the submit / preview status messages */
+.form-status {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status.success {
+  background-color: #DCFCE7;
+  color: #166534;
+  border-left: 4px solid #16A34A;
+}
+
+.form-status.error {
+  background-color: #FEF2F2;
+  color: #B91C1C;
+  border-left: 4px solid #DC2626;
+}
+
+/* "Preview My Report" button (outlined so the blue Submit button stands out) */
+.btn-secondary {
+  display: block;
+  margin-bottom: 16px;
+  padding: 12px 24px;
+  border: 2px solid #2563EB;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  color: #2563EB;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background-color: #EFF6FF;
+}
+
+/* Organized report preview built by js/ReportPreview.js */
+.report-preview {
+  margin-bottom: 24px;
+  padding: 20px;
+  border: 2px solid #16A34A;
+  border-radius: 10px;
+  background-color: #F0FDF4;
+}
+
+.report-preview h3:first-child {
+  margin-top: 0;
+}
+
+.report-preview ol {
+  margin-bottom: 8px;
+}

@@ -1,0 +1,124 @@
+/*
+  Name: Enmanuel Morillo
+  Date: December 2, 2026
+  File: css/home.css
+
+  Styles only the home page (index.html) uses: the blue hero box,
+  the "How It All Works" steps, the benefits list and the bug demo board.
+*/
+
+
+/* ---------- Top of the home page ---------- */
+
+/* Light blue box at the top of the home page */
+#hero {
+  padding: 40px;
+  background-color: #EFF6FF;
+  border-radius: 16px;
+}
+
+.tagline {
+  color: #0F172A;
+}
+
+/* "How It All Works" picture */
+.process-img {
+  display: block;
+  margin: 0 auto 30px;
+}
+
+/* Three step cards side by side */
+.steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.steps li {
+  color: #64748B;
+}
+
+/* Step title goes on its own line under the number */
+.steps li strong {
+  display: block;
+  margin: 8px 0 6px;
+  font-size: 18px;
+}
+
+/* Benefits list in two columns */
+.check-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 30px;
+  margin: 0;
+}
+
+.check-list li {
+  margin-bottom: 10px;
+  color: #0F172A;
+}
+
+
+/* ---------- Demo board (Assignment 12: filled in by js/bug.js) ---------- */
+#bug-board {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+
+#bug-board h2 {
+  text-align: center;
+  color: #0F172A;
+}
+
+/* short intro under the demo board heading */
+.board-intro {
+  max-width: 700px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+/* each bug gets its own light blue card */
+.bug-card {
+  margin-bottom: 20px;
+  padding: 20px 24px;
+  border-left: 6px solid #2563EB;
+  border-radius: 12px;
+  background-color: #EFF6FF;
+}
+
+.bug-card h3 {
+  margin-top: 0;
+  color: #0F172A;
+}
+
+.bug-card p {
+  margin: 6px 0;
+}
+
+/* blue button to match the "Report a Bug" button */
+#fix-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#fix-btn:hover {
+  background-color: #1D4ED8;
+}
+
+/* small gray hint under the button */
+.board-tip {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #64748B;
+}
